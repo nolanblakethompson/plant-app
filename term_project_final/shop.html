@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Garden</title>
+    <link rel="stylesheet" href="styling/styles.css?v=1.0.0">
+    <link rel="stylesheet" href="styling/fonts.css?v=1.0.0">
+    <link rel="stylesheet" href="styling/wheel.css?v=1.0.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playwrite+RO:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="main-nav">
+        <h1 id="logo-title"></h1>
+    </header>
+    
+      <aside id="side-nav">
+        <a id="garden" href="index.html"> <img src="./assets/flower.png" alt="Sunflower Icon" class="nav-icon">   Garden </a>
+        <a id="shop" class ="active" href="shop.html"> <img src="./assets/basket.png" alt="Basket Icon" class="nav-icon">   Shop </a>  
+      </aside>
+      
+    
+      <main id="content">
+        <div  class="weather-box">
+        </div>
+
+        <div id="coins-display" class="coins-box">
+          Coins: <span id="coins-amount"> </span>
+          <img src="./assets/coin.png" alt="Coin Icon" class="coin-icon"> 
+      </div>
+
+        <!-- Shop -->
+        
+        <div class="mystery-box-container">
+          <button id="mystery-box-button"> Open Mystery Box </button>
+          <p id="result"></p>
+        </div>
+
+        <div id="shop-container" class="card-container" >
+        </div>
+
+        <!-- Popup Modal -->
+        <div id="popup" class="popup">
+        </div>
+
+    </main>
+    <script type="module" src="shop.js"></script>
+</body>
+</html>
+      

@@ -1,0 +1,524 @@
+/* Navigation */
+
+body {
+  background-color:#ffd7d6;
+  font-family: "ABeeZee", sans-serif;
+  color:  #002c20;
+}
+
+#side-nav {
+    position: fixed;
+    top: 80px; 
+    left: 0;
+    width: 30px;
+    height: calc(100vh - 80px); 
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+}
+  
+  #side-nav a {
+    display: flex; /* Align text and icon horizontally */
+    align-items: center; /* Vertically center the text and icon */
+    text-decoration: none; /* Remove underline */
+    background-color: #ffffff00; /* Transparent background */
+    border-radius: 50%; /* Oval border */
+    width: 120%;
+    color:  #002c20;
+    font-family: "Playwrite RO", cursive;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 4px 12px; /* Adjust padding for better proportions */
+    transition: font-size  0.2s ease, color 0.5s ease;
+  }
+
+  .nav-icon {
+    width: 20px; /* Adjust the size of the icon */
+    height: 20px;
+    margin-right: 8px; /* Add spacing between the text and the icon */
+  }
+  
+  #side-nav a.active {
+    font-weight: bold; /* Optional: Make the active link bold */
+    text-decoration: underline; /* Add underline to the active link */
+    
+  }
+  
+  #side-nav a:hover,
+  #side-nav a:focus {
+    font-size: 22px;
+    font-style: bold;
+  }
+
+
+
+  #main-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px; /* Increased padding for better spacing */
+    z-index: 1000;
+    box-sizing: border-box; /* Ensures padding is included in width */
+    background-color: #ffd7d600;
+    background: url('../assets/nav-bg.png') no-repeat center center; /* Set the background image */
+    background-size: cover; /* Ensure the image covers the entire nav */
+}
+
+#main-nav > * {
+    flex-shrink: 1; /* Prevents items from overflowing */
+}
+  
+  #logo-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2e7d32;
+    margin: 0;
+  }
+  
+  #profile {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.2s ease;
+  }
+  
+  #profile:hover,
+  #profile:focus {
+    color: #2e7d32;
+    outline: none;
+  }
+
+  /* Main Content */
+
+  #content {
+    margin: 120px 20px 20px 140px; /* Adjusted margin to account for sidebar */
+    padding: 28px;
+    min-height: calc(100vh - 140px); /* Minimum height is the viewport height minus margins */
+    min-width: 500px;
+    border-radius: 28px;
+    box-sizing: border-box; /* Ensures padding is included in the dimensions */
+}
+
+/* coins */
+  .coins-box {
+    background-color: #002c20;
+    position: fixed;
+    top: 16px; /* Adjust the vertical position */
+    right: 40px; /* Adjust the horizontal position */
+    z-index: 1000;
+    margin: 20px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    color:  #ffd7d6;
+    z-index: 2000; /* Ensure it stays above other elements */
+}
+
+.coin-icon {
+  width: 20px; /* Adjust the size of the icon */
+  height: 20px;
+  margin-left: 5px; /* Add spacing between the text and the icon */
+  vertical-align: middle; /* Align the icon with the text */
+}
+
+.weather-box {
+  background-color: #002c20;
+  position: fixed;
+  top: 16px; /* Adjust the vertical position */
+  left: 40px; /* Adjust the horizontal position */
+  z-index: 1000;
+  margin: 20px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  color:  #ffd7d6;
+  z-index: 1000; /* Ensure it stays above other elements */
+}
+
+.bg-button-container {
+  display: flex; /* Use flexbox for alignment */
+  justify-content: flex-end; /* Align buttons to the right */
+  gap: 10px; /* Add spacing between buttons */
+  margin-top: 10px; /* Optional: Add spacing above the container */
+  padding: 5px;
+  margin: 5px;
+}
+
+.bg-button {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+/* Specific button colors */
+#bg-dark-green {
+  background-color: #ffd7d6; /* Dark green */
+  border-color:#002c20;
+  border-style: solid;
+}
+
+#bg-green {
+  background-color: #649d43; /* Green */
+}
+
+#bg-pink {
+  background-color: #ffa2b2; /* Pink */
+}
+
+/* Hover effect */
+button:hover {
+  transform: scale(1.2); /* Increase size on hover */
+}
+
+/* shop card */
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 100px; /* Larger gap for top and bottom */
+  column-gap: 50px; /* Smaller gap for left and right */
+  justify-content: center;
+}
+
+  .card {
+    width: 300px;
+    height: 400px;
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .card:hover {
+    transform: scale(1.02); /* Slightly increase size on hover */
+  }
+  
+  .card-image {
+    width: 100%;
+  }
+  
+  .card-content {
+    padding: 18px;
+    text-align: center; /* Center text inside the popup */
+  }
+  
+  .card-description {
+    font-size: 14px;
+    color: #ffd7d6;
+    margin-bottom: 12px;
+  }
+
+  .buy-button {
+    display: block;
+    position: relative;
+    background-color: #fcd32d00;
+    padding: 4px 20px;
+    border-radius: 50px;
+    border: 2px solid #fcd12d; /* Fixed border shorthand property */
+    color: #fcd12d;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    top: -20px; /* Adjusted to move the button up */
+    font-family: "Playwrite RO", cursive;
+    transition: font-size 0.2s ease;
+    transform: rotate(-15deg); /* Rotate 15 degrees counterclockwise */
+    margin: 0 auto; /* Centers the button horizontally */
+  }
+
+  .buy-button:hover {
+    font-size: 18px;
+  }
+  
+  .card-expand-button {
+    display: inline-block;
+    background-color: #ffffff00;
+    padding: 8px 12px;
+    color: #ff0007;
+    border-style: none;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: "Playwrite RO", cursive;
+
+  }
+  
+  .card-expand-button:hover {
+    transform: scale(1.1); /* Slightly increase size on hover */
+  }
+  
+  /* Shop popup */
+  .popup {
+    display: none; /* Hidden by default */
+    position: fixed;
+    background-color: #97991c; /* Background color */
+    top: 0;
+    right: 0;
+    width: 500px;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    z-index: 1500;
+}
+
+.popup-content {
+  position: fixed; /* Fix the popup content relative to the viewport */
+  top: 50%; /* Position at 50% of the viewport height */
+  right: -120%; /* Start off-screen to the right */
+  transform: translateY(-50%); /* Center vertically */
+  background-color: #002c20; /* Background color */
+  padding: 20px;
+  border-radius: 12px; /* Rounded corners */
+  width: 90%;
+  max-width: 400px; /* Limit the width */
+  max-height: 80vh; /* Limit the height to 80% of the viewport */
+  text-align: center; /* Center text inside the popup */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Add shadow for depth */
+  animation: slideIn 0.5s forwards; /* Add slide-in animation */
+  overflow: auto; /* Enable scrolling for overflowing content */
+}
+
+.popup-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Rounded corners for the image */
+    margin-bottom: 20px;
+}
+
+.popup-title {
+  color: #ff0007;
+  border-style: none;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: "Playwrite RO", cursive;
+  font-size: 24px; /* Larger title font */
+  font-weight: bold;
+    font-family: "ABeeZee", sans-serif;
+  margin-bottom: 15px;
+}
+
+.popup-description {
+  text-align: left;
+}
+
+/* Slide-in animation */
+@keyframes slideIn {
+  from {
+      right: -100%; /* Start off-screen to the right */
+  }
+  to {
+      right: 20px; /* End position, 20px from the right edge */
+  }
+}
+
+@keyframes slideOut {
+  from {
+    right: 20px; /* Start at the visible position */
+  }
+  to {
+    right: -100%; /* Move off-screen to the right */
+  }
+}
+
+.popup-content.slide-out {
+  animation: slideOut 0.5s forwards; /* Apply slide-out animation */
+}
+
+.popup-description {
+    font-size: 16px; /* Slightly larger font for readability */
+    color: #ffd7d6;
+    line-height: 1.6; /* Better line spacing */
+}
+
+.popup-cost,
+.popup-earns {
+  font-size: 18px; /* Larger font for cost and earns */
+  font-weight: bold;
+  color: #ffd7d6;
+  margin-top: 10px; /* Space above the text */
+  display: inline-block; /* Ensures they appear on the same line */
+  margin-right: 10px; /* Adds spacing between the two elements */
+}
+
+.popup-close {
+  position: fixed; /* Keeps the close button fixed in the viewport */
+  top: 5px; /* Distance from the top of the viewport */
+  right: 5px; /* Distance from the right of the viewport */
+  width: 50px; /* Set a fixed width */
+  height: 50px; /* Set the same height as width */
+  font-size: 30px; /* Adjust font size to fit inside the circle */
+  font-weight: bold;
+  background-color: #002c20; /* Background color for the circle */
+   border: 2px solid #fcd12d; 
+  border-radius: 50%; 
+  color: #fcd12d;
+  cursor: pointer;
+  display: flex; /* Center the text inside the circle */
+  align-items: center; /* Vertically center the text */
+  justify-content: center; /* Horizontally center the text */
+  transition: width height font-size ease 0.5s;
+  z-index: 1000; /* Ensures it stays above other elements */
+}
+
+.popup-close:hover {
+    font-size: 36px; /* Slightly larger on hover */
+    width: 52px; /* Set a fixed width */
+    height: 52px; 
+}
+
+/* Garden card + content */
+
+/* Style for the card container */
+.garden-card {
+  width: 400px;
+  height: 400px;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-water {
+  width: 300px;
+  height: 400px;
+  background-color: #e1dcc7;
+  border-style: none;
+  border-radius: 28px;
+  cursor: url('../assets/watering-can.png'), auto; /* Default cursor */
+  transition: transform 0.2s ease; /* Smooth scaling effect */
+  display: flex; /* Ensure proper layout for the image */
+  justify-content: center; /* Center the image horizontally */
+  align-items: center; /* Center the image vertically */
+  overflow: hidden; /* Prevent the image from overflowing the button */
+}
+
+.card-water img {
+  width: 70%; /* Make the image take up the full width of the button */
+  height: auto; /* Make the image take up the full height of the button */
+  object-fit: cover; /* Ensure the image fits nicely within the button */
+  border-radius: 28px; /* Match the button's border radius */
+}
+.card-water:hover,
+.card-water:active {
+  cursor: url('../assets/watering-can.png'), auto; /* Change cursor on hover or press */
+  transform: scale(1.05); /* Slightly increase size on hover */
+}
+
+.btn-secondary {
+  background-color: #dee1c7;
+  border-style: red solid 2px;
+  border-radius: 28px;
+  width: 50px;
+  position: relative;
+  top: -20px;
+  padding: 5px;
+  left: 40px;
+  cursor: url('../assets/watering-can.png'), auto; /* Default cursor */
+  transition: transform 0.2s ease; /* Smooth scaling effect */
+  font-family: "ABeeZee", sans-serif;
+}
+.mystery-box-container {
+  position: relative;
+  border-radius: 20px;
+  padding: 8px;
+  margin-bottom: 80px;
+  margin: 8px;
+  font-family: "ABeeZee", sans-serif;
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+
+}
+
+#mystery-box-button {
+  display: inline-block;
+  background-color: #ffffff00;
+  color: #ff0007;
+  border-style: none;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 20px;
+  font-family: "ABeeZee", sans-serif;
+  transition: font-size 0.2s ease;
+
+}
+
+
+.mystery-box-container :hover {
+  transform: scale(1.05); /* Slightly increase size on hover */
+}
+
+@media (max-width: 1200px) {
+
+  #content {
+    padding: 8px;
+    margin: 20px;
+    margin-top: 120px;
+  }
+}
+
+@media (max-width: 800px) {
+  .coins-box,
+  .water-box {
+      position: static; /* Remove fixed positioning */
+      margin: 20px auto; /* Center horizontally */
+      width: 90%; /* Adjust width for mobile view */
+  }
+
+  .coins-box {
+      margin-top: 20px; /* Add spacing at the top */
+      width: 120px;
+      z-index: 2000;
+  }
+
+  .water-box {
+      margin-top: 10px; /* Add spacing between boxes */
+  }
+
+  #side-nav {
+    width: 20px; /* Shrink the side navigation bar */
+    padding: 10px; /* Reduce padding */
+  }
+
+  #side-nav a {
+    justify-content: center; /* Center the icons */
+    font-size: 0; /* Hide the text */
+    padding: 8px; 
+    margin-left: 8px;/* Adjust padding for smaller size */
+    transition: font-size 0.1s ease, color 0.3s ease; /* Adjust transition for less size difference */
+  }
+
+  #side-nav a:hover {
+    font-size: 12px; /* Show smaller text on hover */
+    color: #004d40; /* Optional: Change text color on hover */
+  }
+
+  .nav-icon {
+    margin-right: 0; /* Remove spacing between icon and text */
+    width: 24px; /* Slightly increase icon size for better visibility */
+    height: 24px;
+  }
+
+#content {
+  padding: 8px;
+  margin: 8px;
+  margin-top: 120px;
+}
+
+.garden-card {
+  width: 300px;
+  height: 400px;
+}
+
+}
